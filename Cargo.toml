@@ -103,7 +103,7 @@ features = [
 thiserror = "2"
 maud = "0.26"
 plotly = "0.12"
-strum = "0.27"
+strum = "0.28"
 strum_macros = "0.26"
 itertools = "0.14.0"
 gnss-rtk = { version = "0.9", optional = true }
