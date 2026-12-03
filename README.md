@@ -30,7 +30,7 @@ Demos
 
 <div align="center">
     <p>
-        <br>Sky plot, signal trajectories and Ionosphere Pierce Points (IPP) reconstructed from raw signal sampling</br>
+        <br>Sky plot, signal trajectories and Ionosphere Pierce Points (IPP) reconstructed from raw signal observations</br>
     </p>
     <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/sky.png>
         <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/sky.png alt="Plot">

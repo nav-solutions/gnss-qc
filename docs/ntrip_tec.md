@@ -70,7 +70,8 @@ the coordinates of the station (RTCM 1005/1006, streamed by most reference stati
 `--position`), and radio ephemerides (from the station streams or from an ephemerides stream).
 A station contributes as soon as its coordinates and the ephemerides of its satellites are known.
 
-## Outputs
+Outputs
+=======
 
 ```text
 OUTPUT/
@@ -91,15 +92,31 @@ NTRIPTEC_20201770000_01D_01H_GIM.INX map 2020-06-25T01:00:00 UTC: 2 receivers, 1
 ```
 
 The IONEX files are standard IONEX (mapping function `COSZ`, elevation cutoff, single layer
-altitude, number of stations and satellites, comments stating that the maps are uncalibrated):
-the [IONEX inputs](ionex.md) of GNSS-Qc, and the `tec` command of rinex-cli, analyze them like any
-other IONEX:
+altitude, number of stations and satellites, comments stating that the maps are uncalibrated).
+
+You may feed the output back into GNSS-Qc for different operations. You can also use 
+the [`rinex-cli`](https://github.com/nav-solutions/rinex-cli) to observe the TEC map:
 
 ```bash
-rinex-cli -f OUTPUT/NTRIPTEC_20261770000_01D_15M_GIM.INX tec --region "France:41,51,-5,10"
+# run for a while, one estimate every 30'
+./examples/ntrip_tec/centipede.sh
+
+# output map post-processing
+rinex-cli \
+    -f examples/ntrip_tec/OUTPUT/NTRIPTEC_20261770000_01D_15M_GIM.INX \
+    tec --region "France:41,51,-5,10"
 ```
 
-## Real-time processing
+TEC evolution over 90mins, 3 continental estimates:
+
+<div style="display; flex; gap; 10px;">
+    <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede_tec1.png alt="TEC1">
+    <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede_tec2.png alt="TEC2">
+    <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede_tec3.png alt="TEC3">
+</div>
+
+Real-time processing
+====================
 
 ### Map after map
 
