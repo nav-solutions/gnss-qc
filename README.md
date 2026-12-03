@@ -16,7 +16,47 @@ navigation...) so that applications only have to feed data in and consume result
 
 GNSS-Qc is licensed under the [Mozilla V2 Public](https://www.mozilla.org/en-US/MPL/2.0) license.
 
-## Principles
+Demos
+=====
+
+<div align="center">
+    <p>
+        <br>RTK+PPP on static ROVER using professional (IGS) static reference point</br>
+    </p>
+    <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/static.png>
+        <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/static.png alt="Plot">
+    </a>
+</div>
+
+<div align="center">
+    <p>
+        <br>Sky plot, signal trajectories and Ionosphere Pierce Points (IPP) reconstructed from raw signal sampling</br>
+    </p>
+    <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/sky.png>
+        <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/sky.png alt="Plot">
+    </a>
+</div>
+
+<div align="center">
+    <p>
+        <br>TEC visualization by projectting an IGS IONEX file</br>
+    </p>
+    <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/tec.png>
+        <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/tec.png alt="Plot">
+    </a>
+</div>
+
+<div align="center">
+    <p>
+        <br>2hours of 2D-TEC reconstruction using the centipede network (`examples/ntrip_tec`)</br>
+    </p>
+    <a href=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede-tec.png>
+        <img src=https://github.com/nav-solutions/gnss-qc/blob/main/plots/front-page/centipede-tec.png alt="Plot">
+    </a>
+</div>
+
+Principles
+==========
 
 GNSS-Qc is a **MISO** processor (Multiple Inputs, Single Output):
 

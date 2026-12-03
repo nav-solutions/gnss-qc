@@ -117,7 +117,8 @@ gnss-qc-traits = { version = "0.6", features = ["processing"] }
 sp3 = { version = "1.5", optional = true, features = ["serde", "qc", "processing"] }
 serde = { version = "1", optional = true, default-features = false, features = ["derive"] }
 rtcm-rs = { version = "0.11", optional = true }
-ntrip-client = { version = "0.3", optional = true, default-features = false, features = ["log"] }
+# ntrip-client = { version = "0.3", optional = true, default-features = false, features = ["log"] }
+ntrip-client = { path = "/home/gbres/github/nav-solutions/ntrip-client", optional = true, default-features = false, features = ["log"] }
 tokio = { version = "1", optional = true, features = ["rt", "time"] }
 futures = { version = "0.3", optional = true }
 
