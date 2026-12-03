@@ -1,6 +1,8 @@
 CASTER=ntrip://crtk.net:2101
 REF_EPOCH="2020-01-01T00:00:00 UTC"
-INTERVAL="15 min"
+INTERVAL="30 min"
+OUTPUT_DIR=examples/ntrip_tec/OUTPUT
+LOGS=examples/ntrip_tec/logs.txt
 
 RUST_LOG=debug ./target/release/examples/ntrip_tec \
   $CASTER/MRSE \
@@ -56,6 +58,6 @@ RUST_LOG=debug ./target/release/examples/ntrip_tec \
   $CASTER/MSVD \
   $CASTER/PALI \
   --interval "$INTERVAL" \
-  --dlat 0.1 \
-  --dlon 0.1 \
-  --output OUTPUT >> logs.txt 2>&1
+  --dlat 2.5 \
+  --dlon 2.5 \
+  --output $OUTPUT_DIR examples/ntrip_tec/OUTPUT >> $LOGS 2>&1
