@@ -416,6 +416,8 @@ fn data_points_serde() {
         items: 100,
         late_items: 1,
         unhandled_items: 2,
+        failed_sources: 0,
+        incomplete_epochs: 0,
     });
 
     round_trip(&QcInterpolatedState {
