@@ -24,3 +24,13 @@ Cargo.lock
 *.swp
 .cache
 *.html
+*.txt
+WORKSPACE/
+*.gzip
+*.zip
+*.rnx
+*.RNX
+*.crx
+*.CRX
+*.inx
+*.INX

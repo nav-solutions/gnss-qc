@@ -89,7 +89,9 @@ pub mod prelude {
     pub use crate::io::rtcm::{QcRtcmDecoder, QcRtcmSource, QcRtcmStats};
 
     #[cfg(feature = "ntrip")]
-    pub use crate::io::ntrip::{QcNtripConfig, QcNtripError, QcNtripRole, QcNtripSource};
+    pub use crate::io::ntrip::{
+        QcNtripConfig, QcNtripError, QcNtripMonitor, QcNtripRole, QcNtripSource,
+    };
 
     #[cfg(feature = "navigation")]
     pub use crate::{
@@ -103,8 +105,8 @@ pub mod prelude {
 
     #[cfg(feature = "ionex")]
     pub use crate::{
-        io::output::QcIppOutput,
-        processors::{QcIppConfig, QcIppProcessor},
+        io::output::{QcIppOutput, QcTecArc, QcTecEstimate},
+        processors::{QcIppConfig, QcIppProcessor, QcObsTecConfig, QcObsTecProcessor},
     };
 
     pub use crate::orbit::{QcClockKind, QcClockPreference, QcOrbitKind, QcOrbitPreference};
