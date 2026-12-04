@@ -106,7 +106,7 @@ plotly = "0.12"
 strum = "0.27"
 strum_macros = "0.26"
 itertools = "0.14.0"
-gnss-rtk = { version = "0.9", optional = true }
+gnss-rtk = { version = "1", optional = true }
 log = { version = "0.4", optional = true }
 anise = { version = "0.10", optional = true }
 cggtts = { version = "4", optional = true, features = ["tracker", "scheduler"] }
