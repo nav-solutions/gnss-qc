@@ -6,7 +6,7 @@ GNSS Quality Control
 [![crates.io](https://docs.rs/gnss-qc/badge.svg)](https://docs.rs/gnss-qc/)
 [![crates.io](https://img.shields.io/crates/d/gnss-qc.svg)](https://crates.io/crates/gnss-qc)
 
-[![MRSV](https://img.shields.io/badge/MSRV-1.82.0-orange?style=for-the-badge)](https://github.com/rust-lang/rust/releases/tag/1.82.0)
+[![MRSV](https://img.shields.io/badge/MSRV-1.90.0-orange?style=for-the-badge)](https://github.com/rust-lang/rust/releases/tag/1.90.0)
 [![License](https://img.shields.io/badge/license-MPL_2.0-orange?style=for-the-badge&logo=mozilla)](https://github.com/nav-solutions/qc-traits/blob/main/LICENSE)
 
 GNSS-Qc is the intermediate layer of the [NAV-Solutions framework](https://github.com/nav-solutions):

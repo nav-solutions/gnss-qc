@@ -1,6 +1,6 @@
 [package]
 name = "gnss-qc"
-version = "0.9.0"
+version = "0.10.0"
 license = "MPL-2.0"
 authors = ["Guillaume W. Bres <guillaume.bressaix@gmail.com>"]
 description = "GNSS data Quality Control"
@@ -87,7 +87,7 @@ embed_ephem = [
 ]
 
 [dependencies.rinex]
-version = "0.25.0-alpha"
+version = "0.25.0-beta"
 features = [
     "qc", 
     "processing", 
@@ -105,7 +105,7 @@ maud = "0.26"
 plotly = "0.12"
 strum = "0.27"
 strum_macros = "0.26"
-itertools = "0.14.0"
+itertools = "0.16"
 gnss-rtk = { version = "1", optional = true }
 log = { version = "0.4", optional = true }
 anise = { version = "0.10", optional = true }
@@ -114,7 +114,7 @@ ionex = { version = "0.2", optional = true, default-features = false }
 gnss-rs = { version = "2", features = ["serde"] }
 hifitime = { version = "4", features = ["serde", "std"] }
 gnss-qc-traits = { version = "0.6", features = ["processing"] }
-sp3 = { version = "1.5", optional = true, features = ["serde", "qc", "processing"] }
+sp3 = { version = "1", optional = true, features = ["serde", "qc", "processing"] }
 serde = { version = "1", optional = true, default-features = false, features = ["derive"] }
 rtcm-rs = { version = "0.11", optional = true }
 ntrip-client = { version = "0.4", optional = true, default-features = false, features = ["log"] }
